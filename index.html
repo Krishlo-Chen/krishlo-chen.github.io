@@ -1,240 +1,59 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jia Chen</title>
-    <link rel="icon" href="icon.jpg" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        body {
-            font-family: 'Trebuchet MS', sans-serif;
-            display: flex;
-            font-size: large;
-            padding: 0;
-            height: 100%;
-            background-color: white; /* 保持背景为白色 */
-            color: black; /* 默认字体颜色为黑色 */
-        }
-
-        .container {
-            display: flex;
-            width: 100%;
-            height: 100%;
-        }
-
-        .black-sidebar {
-            width: 15%;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-
-        .sidebar {
-            width: 25%;
-            background-color: #f4f4f4;
-            padding: 0px;
-            box-sizing: border-box;
-            text-align: center;
-        }
-
-        .sidebar img {
-            margin-top: 20px;
-            width: 90%;
-            border-radius: 50%;
-            margin-bottom: 20px;
-        }
-
-        .sidebar a {
-            display: block;
-            margin: 15px;
-            text-decoration: none;
-            color: #007ea7; /* 修改为浅蓝色字体 */
-            font-size: large;
-        }
-
-        .sidebar h2 {
-            color: #0288d1; /* 修改为稍深的浅蓝色标题 */
-            font-size: xxx-large;
-        }
-
-        .content {
-            margin-top: 0px;
-            width: 45%;
-            padding: 0px;
-            box-sizing: border-box;
-            color: black; /* content区域默认字体颜色保持为黑色 */
-        }
-
-        .content h2 {
-            margin-left: 50px;
-            margin-top: 10px;
-            color: #0288d1; /* 修改为稍深的浅蓝色标题 */
-            font-size: xxx-large;
-        }
-
-        .content p {
-            margin-left: 50px;
-            font-size: large;
-            color: black; /* content区域的段落默认字体颜色保持为黑色 */
-        }
-
-        .content a {
-            color: #007ea7; /* content区域的链接字体颜色修改为浅蓝色 */
-        }
-
-        .content ul {
-            list-style-type: none; /* Remove default list style */
-            padding: 0;
-        }
-
-        .content ul li {
-            margin-bottom: 10px; /* Adjust spacing between list items */
-        }
-
-        .publication-item {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 20px;
-            margin-left: 50px; /* 与About Me内容对齐 */
-        }
-
-        .publication-image {
-            width: 300px; /* 固定图片宽度 */
-            margin-right: 20px;
-        }
-
-        .publication-content {
-            flex: 1; /* 让文字内容占据剩余空间 */
-        }
-
-        .publication-title {
-            font-size: large; /* 使标题与下方内容一致 */
-            font-weight: bold; /* 标题加粗 */
-            margin: 0 0 10px;
-            color: black; /* 保持黑色字体 */
-        }
-
-        .publication-authors {
-            font-size: large; /* 正常字体大小 */
-            margin: 0 0 5px;
-            color: black; /* 保持黑色字体 */
-        }
-
-        .publication-details a {
-            color: #007ea7; /* 链接的颜色 */
-            margin-right: 10px;
-        }
-
-        footer {
-            background-color: #f4f4f4;
-            color: #007ea7; /* 修改为浅蓝色字体 */
-            font-size: x-small;
-            text-align: center;
-            padding: 0px 0px;
-            position: flex;
-            width: 100%;
-            bottom: 0;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jia Chen</title>
+<meta name="description" content="Jia Chen, Ph.D. student at Kyushu University. Agent motion for humans, characters and robots.">
+<meta property="og:title" content="Jia Chen"><meta property="og:description" content="Jia Chen, Ph.D. student at Kyushu University. Agent motion for humans, characters and robots."><meta property="og:image" content="https://krishlo-chen.github.io/assets/img/jia.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Krishlo_Chen">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/font/Chomsky-name.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/font/Texturina.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/mode.js"></script>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div class="container">
-    <div class="black-sidebar"></div>
-    <div class="sidebar">
-        <h2>Jia Chen</h2>
-        <img src="./1.jpg" alt="Your Photo">
-        <a href="mailto:chenj674@mcmaster.ca"><i class="fas fa-address-card"></i> chenj674@mcmaster.ca</a>
-        <a href="https://github.com/Krishlo-Chen" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-        <!--            <a href="https://www.linkedin.com/in/gengyisun/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>-->
-        <a href="https://scholar.google.ca/citations?user=hONj9eIAAAAJ&hl=en" target="_blank"><i
-                class="fas fa-graduation-cap"></i> Google Scholar</a>
-        <a href="./Jia_Chen.pdf" target="_blank"><i class="fas fa-file-pdf"></i> My CV</a>
-        <a>&#x270D My name: 陈嘉</a>
-    </div>
-    <div class="content">
-        <h2>About Me</h2>
-        <p>Master Student in Computer Science at <a href="https://www.mcmaster.ca/" target="_blank">McMaster University,
-            Canada</a>. </p>
-
-        <p> I'm currently a Master student working under the supervision of Professor <a
-                href="https://www.linkedin.com/in/yingying-wang-91233164/?originalSubdomain=ca" target="_blank">Yingying
-            Wang</a>.
-            I am conducting research related to 3D generation, specifically focusing on human motion generation. I am
-            also interested in applying AI technologies to other areas of graphics, such as digital avatar, extended
-            reality, neural rendering, and more.
-        </p>
-        <p>
-            During my undergraduate studies, I focused on computer vision under the guidance of Professor <a
-                href="https://sites.google.com/view/pinglics/home" target="_blank">Ping Li</a> and gained practical
-            experience in sequence prediction under the supervision of
-            Professor <a href="https://dongjingwang.github.io/" target="_blank"> Wang Dongjing</a>.
-            After graduation, I worked as a software development engineer at <a href="https://www.huawei.com/en/"
-                                                                                target="_blank"> Huawei</a> for 9
-            months.
-
-        </p>
-
-        <h2>Main Publications</h2>
-
-        <ul>
-            <li>
-                <div class="publication-item">
-                    <img src="./overview.png" alt="Publication Image" class="publication-image">
-                    <div class="publication-content">
-
-                        <strong> Masked Deconstructed Diffusion for 3D Human Motion Generation from Text </strong><br><br>
-                        <b> Jia</b> Chen, Fangze Liu, Yingying Wang.<br><br>
-
-
-                        <a href="https://aixvr.tecnico.ulisboa.pt/" target="_blank">IEEE AIxVR 2025</a> (Accepted)
-                        <a href="https://krishlo-chen.github.io/MDD/" target="_blank">[Webpage]</a>
-
-                    </div>
-                </div>
-            </li>
-        </ul>
-
-
-        <ul>
-            <li>
-                <div class="publication-item">
-                    <img src="./img_1.png" alt="Publication Image" class="publication-image">
-                    <div class="publication-content">
-
-                        <strong>Gated three-tower transformer for text-driven stock market prediction</strong><br><br>
-                        <b>Jia Chen</b>, Tao Chen, Mengqi Shen, Yunhai Shi, Dongjing Wang, Xin Zhang.<br><br>
-
-
-                        <a href="https://link.springer.com/journal/11042" target="_blank">Multimedia Tools and
-                            Applications</a>
-                        <a
-                        href="https://doi.org/10.1007/s11042-022-11908-1" target="_blank">[Paper]</a>
-
-                    </div>
-                </div>
-            </li>
-        </ul>
-
-
-
-
-
-
-
-
-
-
-        <h2>More About Me</h2>
-        <p>I love animation, which inspires my research. Shirobako introduced me to the basics of 2D and 3D animation. Recent 3D Japanese animations like Girls Band Cry highlight the future of AI in creating high-quality animation.</p>
-
-        <footer>
-            Last updated: 2024-09-02 ---
-        </footer>
-
-    </div>
-
-    <div class="black-sidebar"></div>
-</div>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="w"><a href="#about">About</a><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><div class="mode" role="group" aria-label="Colour mode"><button type="button" data-m="light" aria-label="Light" title="Light"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg></button><button type="button" data-m="auto" aria-label="Follow system" title="Follow system"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.500" rx="2"/><path d="M8.500 20.500h7M12 16.500v4"/></svg></button><button type="button" data-m="dark" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></svg></button></div></div></div>
+<header class="hero" id="about"><div class="w">
+  <div class="bio">
+    <h1 class="name">Jia Chen <span lang="zh">陈嘉</span></h1>
+    <p class="role">First-year Ph.D. student at Kyushu University</p>
+    <p>I am Jia Chen, also known as <b class="kr">Krishlo</b>, a first-year Ph.D. student in Computer Science and a K&#8209;BOOST Research Fellow at <a href="https://www.kyushu-u.ac.jp/en/">Kyushu University</a>, advised by <a href="https://hyoka.ofc.kyushu-u.ac.jp/html/100021361_en.html">Prof. Diego Thomas</a>. I work on <b>agent motion</b>: how humans, characters and robots plan, move and interact in the world. I did my M.Sc. at <a href="https://www.mcmaster.ca/">McMaster University</a> with <a href="https://www.eng.mcmaster.ca/cas/faculty/dr-yingying-wang/">Prof. Yingying Wang</a> and my B.Eng. at <a href="https://www.hdu.edu.cn/">Hangzhou Dianzi University</a>, and worked as a software engineer at Huawei in between.</p>
+    <p>Many hard-won lessons of my own have taught me <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">the bitter lesson</a>. I would rather capture better representations than build systems loaded with priors.</p>
+    <p><b>I am open to research internships and collaborations. Feel free to reach out!</b></p>
+    <div class="bs"><a class="b" href="mailto:chen.jia.636@s.kyushu-u.ac.jp">Email</a><a class="b" href="Jia_Chen.pdf">CV</a><a class="b" href="https://scholar.google.ca/citations?user=hONj9eIAAAAJ&amp;hl=en">Google Scholar</a><a class="b" href="https://github.com/Krishlo-Chen">GitHub</a><a class="b" href="https://x.com/Krishlo_Chen">X</a><a class="b" href="https://orcid.org/0009-0004-2468-5742">ORCID</a><a class="b" href="https://www.linkedin.com/in/jia-chen-422080234/">LinkedIn</a></div>
+  </div>
+  <div class="me"><svg viewBox="0 0 244 244" aria-hidden="true"><circle class="r1" cx="122" cy="122" r="114" pathLength="100"/><circle class="r2" cx="122" cy="122" r="121" pathLength="100"/></svg><img src="assets/img/jia.webp" width="600" height="600" alt="Portrait of Jia Chen"></div>
+</div></header>
+<main class="w" id="main">
+<section id="research"><h2>Agent Motion</h2>
+  <p class="big"><span>Today’s models generate motion that looks real, but a true agent must move with purpose.</span> <span>My research models how actions change the world, giving every agent the foresight to act in it.</span></p>
+  <div class="wide"><video class="auto " src="assets/agent.mp4" poster="assets/agent.jpg" width="1568" height="640" muted loop playsinline preload="none" aria-label="A robot, a plush rabbit and a person show their joints and planned paths, walk along the paths together, then dance in sync"></video></div>
+  <div class="qs">
+    <div><h3>General Embodiment</h3><p class="q">What do all bodies share?</p><p>One representation of motion for humans, characters and robots.</p></div>
+    <div><h3>Causal Foresight</h3><p class="q">What will an action cause?</p><p>Agents that foresee the outcome of an action before they move.</p></div>
+    <div><h3>Scalable Learning</h3><p class="q">What can motion learn from?</p><p>Systems that learn from diverse raw signals and improve with experience.</p></div>
+  </div>
+</section>
+<section id="news"><h2>News</h2><ul class="news" tabindex="0" aria-label="News"><li><time>Apr 2026</time><span>I started my Ph.D. at Kyushu University as a K&#8209;BOOST Research Fellow, supported by the JST BOOST program for next-generation AI researchers.</span></li><li><time>Mar 2026</time><span><a href="projects/ppm/">Parse, Plan and Move</a> is published at GRIVAPP 2026.</span></li><li><time>Nov 2025</time><span>I finished my M.Sc. in Computer Science at McMaster University.</span></li><li><time>Jan 2025</time><span><a href="projects/mdd/">MDD</a> is published at IEEE AIxVR 2025, and I attended the conference.</span></li><li><time>Dec 2024</time><span>I attended NeurIPS 2024.</span></li><li><time>Nov 2024</time><span>I won the Best Demo Prize at the 7th McMaster Computing and Software Poster and Demo Competition.</span></li><li><time>Sep 2024</time><span>I am a teaching assistant for Computer Graphics at McMaster University.</span></li><li><time>Jan 2024</time><span>I started my M.Sc. at McMaster University with Prof. Yingying Wang, working on 3D human motion generation from text.</span></li></ul></section>
+<section id="publications"><h2>Selected Publications</h2><article class="pub"><a href="projects/world-model/" aria-label="Open the project page"><video class="auto " src="assets/wm.mp4" poster="assets/wm.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="The same goal in four situations: go straight, move the object, walk around it, or step sideways through a gap"></video></a><div><h3><a href="projects/world-model/">MoWorld: A Motion World Model for Human-Scene-Object Interaction</a></h3><p class="au"><b>Jia Chen</b> and collaborators</p><p class="ve">Ongoing work, 2026</p><div class="bs"><span class="b off">Paper <small>soon</small></span><span class="b off">Code <small>soon</small></span><a class="b" href="projects/world-model/">Website</a></div></div></article><article class="pub"><a href="projects/goal-reaching/" aria-label="Open the project page"><video class="auto " src="assets/goal.mp4" poster="assets/goal.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="Generated people walk, sit down, kneel, punch a bag and write on a board in different rooms"></video></a><div><h3><a href="projects/goal-reaching/">Planning Sub-Goals and Motion States for Human Motion Generation in Unseen 3D Scenes</a></h3><p class="au"><b>Jia Chen</b> and collaborators</p><p class="ve">Ongoing work, 2026</p><div class="bs"><span class="b off">Paper <small>soon</small></span><span class="b off">Code <small>soon</small></span><a class="b" href="projects/goal-reaching/">Website</a></div></div></article><article class="pub"><a href="projects/ppm/" aria-label="Open the project page"><video class="auto " src="assets/ppm.mp4" poster="assets/ppm.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="People stroll, jump, sit, stand up, run, climb and dance in scanned rooms, one step of a long instruction at a time"></video></a><div><h3><a href="projects/ppm/">Parse, Plan and Move: Text-Driven Multi-Task Diffusion for Human-Scene Interaction Generation</a></h3><p class="au"><b>Jia Chen</b>, Yingying Wang</p><p class="ve">GRIVAPP 2026</p><div class="bs"><button class="b" type="button" aria-expanded="false" aria-controls="ppm-abs">Abs</button><a class="b" href="https://www.scitepress.org/Papers/2026/144830/144830.pdf">Paper</a><button class="b" type="button" aria-expanded="false" aria-controls="ppm-bib">Bib</button><a class="b" href="projects/ppm/">Website</a></div><div class="more" id="ppm-abs" hidden>Generating human-scene interaction (HSI) has broad applications in virtual reality, augmented reality and games. Text instructions provide a friendly and accessible interface for users to specify their high-level scene interaction requirements. However, it is challenging to build a generative HSI model that understands both users’ arbitrary textual instructions and dense geometric scene constraints. In this work, we propose a framework that parses multi-task instructions, plans and implements HSI motions in three stages. First, the task parser parses long complex user instructions, and decomposes them into atomic sub-tasks. Then, the planner takes sub-task instructions together with 2D maps of the scene as input, and outputs sub-task plans and sparse motion guidances for interactions of different types. Lastly, based on the guidances and the 3D scene meshes, the implementer generates diverse HSI motion segments through diffusion for corresponding sub-tasks. Our framework is fully automatic, and handles multi-modal input data by integrating foundational large language models (LLMs) for processing texts, and motion diffusion models (MDM) for understanding the 3D scene and motion constraints. We demonstrate initial qualitative results generated from this framework, showing great promise in text-driven HSI generation tasks.</div><div class="more" id="ppm-bib" hidden><pre>@inproceedings{chen2026parse,
+  title     = {Parse, Plan and Move: Text-Driven Multi-Task Diffusion for Human-Scene Interaction Generation},
+  author    = {Chen, Jia and Wang, Yingying},
+  booktitle = {Proceedings of the 21st International Conference on Computer Graphics, Interaction and Visualization Theory and Applications (GRIVAPP)},
+  pages     = {412--421},
+  year      = {2026},
+  doi       = {10.5220/0014483000004728}
+}</pre></div></div></article><article class="pub"><a href="projects/mdd/" aria-label="Open the project page"><video class="auto " src="assets/mdd.mp4" poster="assets/mdd.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="A person and a plush rabbit perform the same motions generated from text"></video></a><div><h3><a href="projects/mdd/">MDD: Masked Deconstructed Diffusion for 3D Human Motion Generation from Text</a></h3><p class="au"><b>Jia Chen</b>, Fangze Liu, Yingying Wang</p><p class="ve">IEEE AIxVR 2025</p><div class="bs"><button class="b" type="button" aria-expanded="false" aria-controls="mdd-abs">Abs</button><a class="b" href="https://ieeexplore.ieee.org/document/10896143/">Paper</a><button class="b" type="button" aria-expanded="false" aria-controls="mdd-bib">Bib</button><a class="b" href="https://github.com/Krishlo-Chen/mdd-codes">Code</a><a class="b" href="projects/mdd/">Website</a></div><div class="more" id="mdd-abs" hidden>We present MDD (Masked Deconstructed Diffusion), a novel framework for generating high-fidelity 3D human motions from textual descriptions. Our MDD framework employs a multi-stage Kinematic Chain Quantization (KCQ) that effectively encodes motion sequences into a compact yet expressive codebook by capturing both local and global human kinematic features. This codebook is then leveraged by a Masked Deconstructed Diffusion Transformer (MDDT), which takes text inputs and iteratively refines the output motion sequence through masked index prediction in a deconstructed diffusion process. By aligning the prediction with the denoising process, our method strikes an optimal balance between generation quality and computational efficiency. Extensive evaluations on multiple established benchmarks demonstrate that MDD consistently outperforms state-of-the-art methods in terms of precision and semantic accuracy, while achieving superior inference speed. Our generated motions are further validated in multiple virtual reality (VR) scenes, showcasing the effectiveness of our framework in VR applications.</div><div class="more" id="mdd-bib" hidden><pre>@inproceedings{chen2025mdd,
+  title     = {MDD: Masked Deconstructed Diffusion for 3D Human Motion Generation from Text},
+  author    = {Chen, Jia and Liu, Fangze and Wang, Yingying},
+  booktitle = {2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)},
+  pages     = {61--72},
+  year      = {2025},
+  doi       = {10.1109/AIxVR63409.2025.00017}
+}</pre></div></div></article></section>
+</main>
+<footer><div class="w">© 2026 Jia Chen</div></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
